@@ -378,7 +378,7 @@ private val FallbackContributors =
         ContributorEntry(
             login = "realidkroo",
             avatarUrl = githubAvatarUrl("realidkroo"),
-            profileUrl = "https://github.com/realidkroo",
+            profileUrl = "https://github.com/kayyonly",
         ),
         ContributorEntry(
             login = "realkeichi",

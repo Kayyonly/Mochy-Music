@@ -81,7 +81,7 @@
 <h1>Installing</h1>
 <p class="sub">getting mochy on your phone</p>
 <ol>
-  <li>go to the <a href="https://github.com/realidkroo/Mochy-Music/releases">releases page</a> and download the apk. <b>arm64</b> is for almost every phone, <b>universal</b> works everywhere but its bigger.</li>
+  <li>go to the <a href="https://github.com/kayyonly/Mochy-Music/releases">releases page</a> and download the apk. <b>arm64</b> is for almost every phone, <b>universal</b> works everywhere but its bigger.</li>
   <li>open it, android asks if you trust the source, say yes.</li>
   <li>open mochy, it walks you thru a few steps: a username, importing (you can skip), and a check if your phone can do blur.</li>
 </ol>
@@ -3697,7 +3697,7 @@ spl1 = tanh(spl1 * k) / k * (1 + t) * 0.5 + spl1 * (1 - t) * 0.5;</code></pre>
 <h2>Native effects (<code>mochy_fx.h</code>)</h2>
 <p>for heavy dsp or multi-channel/bitstream processing, a <a href="#modules-zip">signed code zip</a> can ship a shared library and list it with <code>"native"</code>:</p>
 <pre><code class="json">"audio": [ { "id": "objects", "native": "libmyfx.so" } ]</code></pre>
-<p>the library exports one C function, <code>mochy_fx_processors(int* count)</code> (<code>MOCHY_FX_ENTRY</code>), returning pointers to <code>mochy_fx_processor</code> structs with <code>abi = MOCHY_FX_ABI</code> (<code>1</code>) from <a href="https://github.com/realidkroo/Mochy-Music/blob/main/modules/api/native/mochy_fx.h"><code>modules/api/native/mochy_fx.h</code></a>. every processor returned shows up automatically under your module's name.</p>
+<p>the library exports one C function, <code>mochy_fx_processors(int* count)</code> (<code>MOCHY_FX_ENTRY</code>), returning pointers to <code>mochy_fx_processor</code> structs with <code>abi = MOCHY_FX_ABI</code> (<code>1</code>) from <a href="https://github.com/kayyonly/Mochy-Music/blob/main/modules/api/native/mochy_fx.h"><code>modules/api/native/mochy_fx.h</code></a>. every processor returned shows up automatically under your module's name.</p>
 
 <h3>Parameter scales (<code>mochy_fx_param.scale</code>)</h3>
 <div class="tbl"><table>
@@ -4222,7 +4222,7 @@ unzip -l neon-night.mochyymodule.zip</code></pre>
   <li>it stays in the app's private storage on your phone. mochy has no account system and no server collecting logins.</li>
   <li>its open source (GPL-3.0), you can read exactly what it does.</li>
 </ul>
-<div class="note">only download mochy from the <a href="https://github.com/realidkroo/Mochy-Music/releases">releases page</a>. a random mediafire or telegram link can be a modified app.</div>
+<div class="note">only download mochy from the <a href="https://github.com/kayyonly/Mochy-Music/releases">releases page</a>. a random mediafire or telegram link can be a modified app.</div>
 <h2>Quick answers</h2>
 <div class="tbl"><table>
 <tr><th>question</th><th>answer</th></tr>
@@ -4250,7 +4250,7 @@ unzip -l neon-night.mochyymodule.zip</code></pre>
   <li>a phone with usb debugging, or an emulator</li>
 </ul>
 <h2>Steps</h2>
-<pre><code>git clone https://github.com/realidkroo/mochy-music.git
+<pre><code>git clone https://github.com/kayyonly/mochy-music.git
 cd mochy-music</code></pre>
 <ol>
   <li>open the folder in android studio once and let it sync. this creates <code>local.properties</code> with your sdk path.</li>
@@ -4277,7 +4277,7 @@ DISCORD_CLIENT_ID=...</code></pre>
   <li><code>Unresolved reference</code> or hilt errors that make no sense: delete the <code>build/</code> folders and <code>.gradle/</code> and build again.</li>
   <li>stuck or weird gradle: <code>./build.sh -k</code>, then try again.</li>
   <li>wrong java: gradle must use jdk 21 (android studio → settings → build tools → gradle → gradle jdk).</li>
-  <li>still stuck? open an <a href="https://github.com/realidkroo/Mochy-Music/issues">issue</a> with the error text.</li>
+  <li>still stuck? open an <a href="https://github.com/kayyonly/Mochy-Music/issues">issue</a> with the error text.</li>
 </ul>
 <h2>Checking your change</h2>
 <pre><code>./gradlew :app:compileArm64FossDebugKotlin
@@ -4308,7 +4308,7 @@ val cover = rememberCover(song)</code></pre>
   <li>no trackers or analytics. not collecting your data is a goal of the project.</li>
 </ul>
 <h2>Bugs</h2>
-<p>open an <a href="https://github.com/realidkroo/Mochy-Music/issues">issue</a> with your mochy version, android version and device, what you did, what you expected, and what happened. logs (<code>adb logcat</code>) and a screenshot help a lot.</p>
+<p>open an <a href="https://github.com/kayyonly/Mochy-Music/issues">issue</a> with your mochy version, android version and device, what you did, what you expected, and what happened. logs (<code>adb logcat</code>) and a screenshot help a lot.</p>
 <p>mochy is GPL-3.0. by contributing, your work is under the same license. forks are welcome: keep the credits, and keep it free.</p>
 </article>
 
@@ -4457,7 +4457,7 @@ val cover = rememberCover(song)</code></pre>
   <nav class="footer-links" aria-label="Mochy links">
     <a href="#welcome">Docs</a>
     <a href="../changelog.html">Changelog</a>
-    <a href="https://github.com/realidkroo/Mochy-Music">Github</a>
+    <a href="https://github.com/kayyonly/Mochy-Music">Github</a>
     <a href="https://discord.gg/NTmqVphbRY">Join discord</a>
     <a href="../download.html">Download now</a>
   </nav>

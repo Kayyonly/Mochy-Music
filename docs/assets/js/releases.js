@@ -4,7 +4,7 @@
 
   var API = "https://api.github.com/repos/realidkroo/Mochy-Music/releases?per_page=30";
   var COMMITS_API = "https://api.github.com/repos/realidkroo/Mochy-Music/commits/";
-  var REPO = "https://github.com/realidkroo/Mochy-Music";
+  var REPO = "https://github.com/kayyonly/Mochy-Music";
   var FALLBACK = REPO + "/releases/latest";
   var KEY = "mochy_releases_v1";
   var TTL = 60 * 60 * 1000;
@@ -379,7 +379,7 @@
       if (pre) {
         text("dlPreText", preLabel(pre) + " · " + version(pre) + " is out to test. it's a pre-release, so expect rough edges.");
         var l = byId("dlPreLink");
-        if (l) l.href = pre.html_url || "https://github.com/realidkroo/Mochy-Music/releases";
+        if (l) l.href = pre.html_url || "https://github.com/kayyonly/Mochy-Music/releases";
       }
     }
     text("dlIntro", nightlyOn
