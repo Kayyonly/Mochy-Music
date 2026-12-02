@@ -2,8 +2,8 @@
 (function () {
   "use strict";
 
-  var API = "https://api.github.com/repos/realidkroo/Mochy-Music/releases?per_page=30";
-  var COMMITS_API = "https://api.github.com/repos/realidkroo/Mochy-Music/commits/";
+  var API = "https://api.github.com/repos/kayyonly/Mochy-Music/releases?per_page=30";
+  var COMMITS_API = "https://api.github.com/repos/kayyonly/Mochy-Music/commits/";
   var REPO = "https://github.com/kayyonly/Mochy-Music";
   var FALLBACK = REPO + "/releases/latest";
   var KEY = "mochy_releases_v1";

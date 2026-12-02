@@ -78,7 +78,7 @@ private data class LeadDevEntry(
     val name: String,
     val githubUser: String,
     val devSpaceIndex: Int,
-    @DrawableRes val fallbackAvatar: Int,
+    @DrawableRes val fallbackAvatar: Int?,
 )
 
 @Immutable
@@ -119,6 +119,12 @@ private val LeadDevs =
             githubUser = "realidkroo",
             devSpaceIndex = 0,
             fallbackAvatar = R.drawable.frame_51_3,
+        ),
+        LeadDevEntry(
+            name = "kayy",
+            githubUser = "kayyonly",
+            devSpaceIndex = 0,
+            fallbackAvatar = null,
         ),
         LeadDevEntry(
             name = "key",
